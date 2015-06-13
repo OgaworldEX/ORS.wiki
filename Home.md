@@ -5,7 +5,9 @@ ORS is WebApplication Test Tool
 ## How to Use
 
 ORS_vX.X.jar is Runnable JarFile
+
 or
+
 $java -jar ORS_vX.X.jar
 
 
