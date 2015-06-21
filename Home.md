@@ -15,5 +15,7 @@ $java -jar ORS_vX.X.jar
 java8 later
 
 ## Screenshot
-![起動画面](wiki/images/ors1.png)
-![実行画面](wiki/images/ors2.png)
+Startup screen
+![Boot View](wiki/images/ors1.png)
+Running screen
+![Exec View](wiki/images/ors2.png)
