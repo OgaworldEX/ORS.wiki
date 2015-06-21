@@ -12,6 +12,8 @@ $java -jar ORS_vX.X.jar
 
 ## Required Java
 
-Required java8 later
+java8 later
 
-
+## Screenshot
+![起動画面](wiki/images/ors1.png)
+![実行画面](wiki/images/ors2.png)
